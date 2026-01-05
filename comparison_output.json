@@ -1,0 +1,52 @@
+[
+  {
+    "model_name": "mock-model-v1",
+    "provider": "MockProvider",
+    "response": {
+      "hobby": "A college student enjoys graphic design and makes ...",
+      "target_markets": [
+        {
+          "name": "Local Small Businesses",
+          "description": "Small cafes or shops needing event posters."
+        },
+        {
+          "name": "Student Organizations",
+          "description": "Clubs needing promotional materials."
+        },
+        {
+          "name": "Online Freelance Platforms",
+          "description": "Fiverr or Upwork clients looking for cheap design."
+        },
+        {
+          "name": "Non-profits/Charities",
+          "description": "Organizations that need help but have low budgets."
+        },
+        {
+          "name": "Personalized Gifts",
+          "description": "Custom posters for birthdays or anniversaries."
+        }
+      ],
+      "test_strategies": [
+        {
+          "method": "Social Media Showcase",
+          "description": "Post designs on Instagram/TikTok to gauge interest."
+        },
+        {
+          "method": "Free Samples",
+          "description": "Offer first poster free to a few clients in exchange for testimonials."
+        },
+        {
+          "method": "Print-on-Demand",
+          "description": "Upload designs to Redbubble to see if they sell without inventory."
+        }
+      ],
+      "recommended_skill": {
+        "name": "Digital Marketing",
+        "reason": "To learn how to reach potential clients effectively."
+      }
+    },
+    "raw_response": "{\"target_markets\": [{\"name\": \"Local Small Businesses\", \"description\": \"Small cafes or shops needing event posters.\"}, {\"name\": \"Student Organizations\", \"description\": \"Clubs needing promotional materials.\"}, {\"name\": \"Online Freelance Platforms\", \"description\": \"Fiverr or Upwork clients looking for cheap design.\"}, {\"name\": \"Non-profits/Charities\", \"description\": \"Organizations that need help but have low budgets.\"}, {\"name\": \"Personalized Gifts\", \"description\": \"Custom posters for birthdays or anniversaries.\"}], \"test_strategies\": [{\"method\": \"Social Media Showcase\", \"description\": \"Post designs on Instagram/TikTok to gauge interest.\"}, {\"method\": \"Free Samples\", \"description\": \"Offer first poster free to a few clients in exchange for testimonials.\"}, {\"method\": \"Print-on-Demand\", \"description\": \"Upload designs to Redbubble to see if they sell without inventory.\"}], \"recommended_skill\": {\"name\": \"Digital Marketing\", \"reason\": \"To learn how to reach potential clients effectively.\"}}",
+    "execution_time_ms": 500.4303455352783,
+    "cost_estimate_usd": 0.0
+  }
+]
